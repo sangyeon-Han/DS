@@ -10,7 +10,7 @@
 | 02 | [호텔예약 데이터 분석](./과제/02_호텔예약_데이터분석) | 결측치·오류값 처리, IQR 이상치, 파생변수, 취소율 시각화 | pandas, numpy, matplotlib, seaborn |
 | 03 | [SQL 제약회사 판매분석](./과제/03_SQL_제약회사판매분석) | 조건 조회, 집계·HAVING, JOIN·서브쿼리, View 검증, 윈도우 함수 | PostgreSQL, DBeaver |
 | 04 | [추론통계 & 실험설계](./assignments/04_inferential_statistics) | t검정, ANOVA·Tukey HSD, 단순 선형 회귀, A/B 테스트 | pandas, numpy, scipy, matplotlib |
-| 05 | [강판 결함 유형 분류](./과제/05_강판결함_유형분류) | 데이터 탐색, 전처리, Baseline 모델 비교 | pandas, scikit-learn, xgboost, lightgbm |
+| 05 | [강판 결함 유형 분류](./assignments/05_steel_plates_classification) | 데이터 탐색, 전처리, Baseline 모델 비교 | pandas, scikit-learn, xgboost, lightgbm |
 
 ## 수업 실습
 
@@ -30,23 +30,23 @@ DS/
 │   ├── 02_호텔예약_데이터분석/
 │   │   ├── README.md
 │   │   └── 호텔예약_데이터분석.ipynb
-│   ├── 03_SQL_제약회사판매분석/
+│   └── 03_SQL_제약회사판매분석/
+│       ├── README.md
+│       ├── 제약회사_제품판매_데이터_원본.csv
+│       ├── Part1_조건조회.sql ~ Part6_윈도우함수_상위제품.sql
+│       └── images/
+├── assignments/
+│   ├── 04_inferential_statistics/
 │   │   ├── README.md
-│   │   ├── 제약회사_제품판매_데이터_원본.csv
-│   │   ├── Part1_조건조회.sql ~ Part6_윈도우함수_상위제품.sql
-│   │   └── images/
-│   └── 05_강판결함_유형분류/
+│   │   ├── 의사결정_요약.md
+│   │   ├── requirements.txt
+│   │   ├── Part1_주방품질_두집단비교.ipynb ~ Part4_게임_AB테스트.ipynb
+│   │   └── data/
+│   └── 05_steel_plates_classification/
 │       ├── README.md
 │       ├── steel_plates_baseline_v2.ipynb
 │       ├── 강판 결함 데이터 탐색(EDA) 정리.pdf
 │       └── steel_plates_faults.csv
-├── assignments/
-│   └── 04_inferential_statistics/
-│       ├── README.md
-│       ├── 의사결정_요약.md
-│       ├── requirements.txt
-│       ├── Part1_주방품질_두집단비교.ipynb ~ Part4_게임_AB테스트.ipynb
-│       └── data/
 └── 실습/
     └── 2.06_데이터스케일링/
         ├── README.md
